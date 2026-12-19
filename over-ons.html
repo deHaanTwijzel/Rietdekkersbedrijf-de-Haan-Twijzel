@@ -3,25 +3,306 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Over ons - Rietdekkersbedrijf De Haan</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #faf8f2;
+      color: #29312c;
+    }
+
+    .container {
+      width: min(1000px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: #263d32;
+      color: white;
+      padding: 45px 0;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, serif;
+      font-size: 2.7rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #eee3c9;
+      font-size: 1.1rem;
+    }
+
+    main {
+      padding: 55px 0;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 30px;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #263d32;
+      font-family: Georgia, serif;
+      font-size: 2rem;
+    }
+
+    h3 {
+      color: #263d32;
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    .intro {
+      font-size: 1.15rem;
+    }
+
+    .waarden {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .waarde {
+      background: #eee3c9;
+      padding: 22px;
+      border-radius: 8px;
+    }
+
+    .waarde h3 {
+      margin-top: 0;
+    }
+
+    .stappen {
+      padding-left: 20px;
+    }
+
+    .stappen li {
+      margin-bottom: 14px;
+    }
+
+    .knoppen {
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button-primary {
+      background: #c7a66a;
+      color: #17291f;
+    }
+
+    .button-secondary {
+      background: #263d32;
+      color: white;
+    }
+
+    .button:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      background: #263d32;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 2.1rem;
+      }
+
+      section {
+        padding: 25px;
+      }
+
+      .waarden {
+        grid-template-columns: 1fr;
+      }
+
+      .knoppen {
+        flex-direction: column;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <h1>Over Rietdekkersbedrijf De Haan</h1>
+  <header>
+    <div class="container">
+      <h1>Over ons</h1>
+      <p>Vakmanschap, kwaliteit en aandacht voor ieder dak.</p>
+    </div>
+  </header>
 
-  <p>
-    Rietdekkersbedrijf De Haan uit Twijzel is gespecialiseerd in
-    rieten daken, schroefdaken en dakonderhoud.
-  </p>
+  <main>
+    <div class="container">
 
-  <p>
-    Wij combineren traditioneel vakmanschap met moderne kennis en
-    zorgen voor een passende oplossing voor ieder dak.
-  </p>
+      <section>
+        <h2>Rietdekkersbedrijf De Haan</h2>
 
-  <p>
-    <a href="index.html">Terug naar de homepagina</a>
-  </p>
+        <p class="intro">
+          Rietdekkersbedrijf De Haan is gevestigd in Twijzel en richt zich op
+          het aanleggen, onderhouden en renoveren van rieten daken.
+        </p>
+
+        <p>
+          Een rieten dak is meer dan alleen een dakbedekking. Het geeft een woning
+          een karakteristieke uitstraling en kan, wanneer het goed wordt aangelegd
+          en onderhouden, jarenlang meegaan.
+        </p>
+
+        <p>
+          Wij vinden het belangrijk om zorgvuldig te werken en duidelijke afspraken
+          te maken. Van het eerste advies tot de laatste afwerking denken wij met
+          onze klanten mee.
+        </p>
+      </section>
+
+      <section>
+        <h2>Waar wij voor staan</h2>
+
+        <div class="waarden">
+
+          <div class="waarde">
+            <h3>Vakmanschap</h3>
+            <p>
+              Rietdekken vraagt om ervaring, nauwkeurigheid en oog voor detail.
+              Wij besteden aandacht aan iedere laag en iedere afwerking.
+            </p>
+          </div>
+
+          <div class="waarde">
+            <h3>Kwaliteit</h3>
+            <p>
+              Wij werken met zorg en kiezen materialen die passen bij het dak,
+              de woning en de wensen van de klant.
+            </p>
+          </div>
+
+          <div class="waarde">
+            <h3>Persoonlijk contact</h3>
+            <p>
+              Iedere woning en iedere situatie is anders. Daarom geven wij
+              persoonlijk advies en houden wij de communicatie duidelijk.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>Onze werkwijze</h2>
+
+        <p>
+          Een goed resultaat begint met een duidelijke voorbereiding. Wij werken
+          meestal volgens de volgende stappen:
+        </p>
+
+        <ol class="stappen">
+          <li>
+            <strong>Kennismaking:</strong>
+            we bespreken uw wensen, plannen en vragen.
+          </li>
+
+          <li>
+            <strong>Inspectie:</strong>
+            we bekijken de huidige situatie en beoordelen wat er nodig is.
+          </li>
+
+          <li>
+            <strong>Advies en offerte:</strong>
+            u ontvangt een duidelijk voorstel dat aansluit bij uw dak.
+          </li>
+
+          <li>
+            <strong>Uitvoering:</strong>
+            de werkzaamheden worden zorgvuldig en netjes uitgevoerd.
+          </li>
+
+          <li>
+            <strong>Oplevering:</strong>
+            we lopen het werk samen na en geven uitleg over onderhoud.
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Voor welke werkzaamheden kunt u bij ons terecht?</h2>
+
+        <p>
+          Wij helpen onder andere met:
+        </p>
+
+        <ul>
+          <li>Het aanleggen van nieuwe rieten daken</li>
+          <li>Het vervangen of renoveren van bestaande rieten daken</li>
+          <li>Onderhoud en reparatie van rieten daken</li>
+          <li>Advies over de levensduur en conditie van uw dak</li>
+          <li>Afwerking rondom schoorstenen, dakramen en aansluitingen</li>
+          <li>Het bespreken van mogelijkheden voor uw woning of bedrijfspand</li>
+        </ul>
+
+        <p>
+          Staat uw vraag er niet bij? Neem dan gerust contact met ons op.
+          We bekijken graag samen wat er mogelijk is.
+        </p>
+
+        <div class="knoppen">
+          <a class="button button-primary" href="contact.html">
+            Vraag informatie aan
+          </a>
+
+          <a class="button button-secondary" href="index.html">
+            Terug naar home
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        <strong>Rietdekkersbedrijf De Haan</strong>
+      </p>
+
+      <p>
+        Twijzel, Friesland
+      </p>
+    </div>
+  </footer>
 
 </body>
 </html>
