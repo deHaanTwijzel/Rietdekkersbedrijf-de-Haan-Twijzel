@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact - Rietdekkersbedrijf De Haan</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #faf8f2;
+      color: #29312c;
+    }
+
+    .container {
+      width: min(850px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: #263d32;
+      color: white;
+      padding: 35px 0;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, serif;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #eee3c9;
+    }
+
+    main {
+      padding: 55px 0;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #263d32;
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #263d32;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #c9cec8;
+      border-radius: 6px;
+      font: inherit;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 25px;
+      border: 0;
+      border-radius: 6px;
+      background: #c7a66a;
+      color: #17291f;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #b28e50;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 25px;
+      color: #263d32;
+      font-weight: bold;
+    }
+
+    .gegevens {
+      margin-top: 30px;
+      padding: 20px;
+      background: #eee3c9;
+      border-left: 4px solid #c7a66a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Neem contact op</h1>
+      <p>Vraag vrijblijvend informatie of een offerte aan.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="contact-box">
+
+        <h2>Uw aanvraag</h2>
+
+        <p>
+          Vul het formulier in. Wij nemen zo snel mogelijk contact met u op.
+        </p>
+
+        <form
+          action="https://api.staticforms.dev/submit"
+          method="POST"
+        >
+
+          <input
+            type="hidden"
+            name="apiKey"
+            value="VUL_HIER_JOUW_API_KEY_IN"
+          >
+
+          <input
+            type="hidden"
+            name="redirectTo"
+            value="https://JOUW-GEBRUIKERSNAAM.github.io/JOUW-REPOSITORY/bedankt.html"
+          >
+
+          <label for="naam">Naam *</label>
+          <input
+            type="text"
+            id="naam"
+            name="name"
+            placeholder="Uw naam"
+            required
+          >
+
+          <label for="email">E-mailadres *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="uw@email.nl"
+            required
+          >
+
+          <label for="telefoon">Telefoonnummer</label>
+          <input
+            type="tel"
+            id="telefoon"
+            name="phone"
+            placeholder="06 - 12345678"
+          >
+
+          <label for="onderwerp">Waar kunnen wij u mee helpen?</label>
+          <select id="onderwerp" name="subject">
+            <option value="Offerte rieten dak">Offerte rieten dak</option>
+            <option value="Dakonderhoud">Dakonderhoud</option>
+            <option value="Timmerwerk">Timmerwerk</option>
+            <option value="Pannendak of dakplaten">Pannendak of dakplaten</option>
+            <option value="Anders">Anders</option>
+          </select>
+
+          <label for="bericht">Uw bericht *</label>
+          <textarea
+            id="bericht"
+            name="message"
+            placeholder="Vertel kort wat u nodig heeft..."
+            required
+          ></textarea>
+
+          <button type="submit">
+            Bericht versturen
+          </button>
+
+        </form>
+
+        <div class="gegevens">
+          <strong>Rietdekkersbedrijf De Haan</strong><br>
+          Twijzel, Friesland<br>
+          Neem gerust contact op voor advies of een vrijblijvende offerte.
+        </div>
+
+        <a class="back-link" href="index.html">
+          ← Terug naar de homepagina
+        </a>
+
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
