@@ -4,169 +4,285 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Rietdekkersbedrijf De Haan | Twijzel</title>
-  <meta name="description" content="Rietdekkersbedrijf De Haan uit Twijzel voor rietdekken, onderhoud en reparatie van rieten daken in Friesland.">
+  <title>Rietdekkersbedrijf De Haan Twijzel</title>
+
+  <meta name="description" content="Rietdekkersbedrijf De Haan uit Twijzel is gespecialiseerd in traditionele rieten daken, schroefdaken, onderhoud, timmerwerk, pannendaken en dakgoten.">
 
   <style>
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       color: #333;
-      background: #f5f3ed;
-      line-height: 1.6;
+      background: #f5f2eb;
+      line-height: 1.7;
     }
 
     header {
-      background: #294936;
+      background: #263f2d;
       color: white;
-      padding: 22px 20px;
-      text-align: center;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
     }
 
-    header h1 {
-      margin: 0;
-      font-size: 30px;
+    .header-inner {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
 
-    nav {
-      margin-top: 12px;
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 0.3px;
     }
 
     nav a {
       color: white;
       text-decoration: none;
-      margin: 0 12px;
+      margin-left: 22px;
       font-weight: bold;
     }
 
     nav a:hover {
-      text-decoration: underline;
+      color: #d9ad6c;
     }
 
     .hero {
-      min-height: 480px;
-      padding: 80px 20px;
+      min-height: 570px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       color: white;
+      padding: 80px 20px;
       background:
-        linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42)),
-        url("images/rietdak.jpg") center/cover;
+        linear-gradient(rgba(25, 45, 31, 0.62), rgba(25, 45, 31, 0.62)),
+        url("images/rietdak.jpg") center center / cover no-repeat;
     }
 
     .hero-content {
-      max-width: 750px;
+      max-width: 850px;
     }
 
-    .hero h2 {
-      font-size: 42px;
-      margin: 0 0 15px;
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      margin: 0 0 20px;
     }
 
     .hero p {
-      font-size: 20px;
+      font-size: 21px;
+      margin: 0 auto 28px;
+      max-width: 700px;
     }
 
     .button {
       display: inline-block;
-      margin-top: 18px;
-      padding: 13px 24px;
-      border-radius: 5px;
-      background: #c58b45;
+      background: #c28b4b;
       color: white;
+      padding: 13px 25px;
+      border-radius: 5px;
       text-decoration: none;
       font-weight: bold;
+      margin: 5px;
+      transition: 0.2s;
     }
 
     .button:hover {
-      background: #a96f32;
+      background: #a97035;
+      transform: translateY(-2px);
+    }
+
+    .button-light {
+      background: transparent;
+      border: 2px solid white;
+    }
+
+    .button-light:hover {
+      background: white;
+      color: #263f2d;
     }
 
     main {
-      max-width: 1100px;
-      margin: 45px auto;
-      padding: 0 20px;
+      max-width: 1150px;
+      margin: auto;
+      padding: 65px 20px;
     }
 
     .intro {
+      max-width: 850px;
+      margin: 0 auto 65px;
       text-align: center;
-      max-width: 750px;
-      margin: 0 auto 40px;
     }
 
     .intro h2,
-    .diensten h2 {
-      color: #294936;
+    .section-title {
+      color: #263f2d;
+      font-size: 32px;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .intro p {
+      font-size: 18px;
+    }
+
+    .highlight {
+      background: white;
+      border-left: 6px solid #c28b4b;
+      padding: 25px 30px;
+      margin: 35px 0;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .highlight p {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
     }
 
     .diensten {
-      text-align: center;
-    }
-
-    .cards {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 25px;
+      gap: 25px;
+      margin-bottom: 70px;
     }
 
-    .card {
+    .dienst {
       background: white;
       border-radius: 8px;
       overflow: hidden;
-      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+      transition: 0.2s;
     }
 
-    .card img {
+    .dienst:hover {
+      transform: translateY(-5px);
+    }
+
+    .dienst img {
       width: 100%;
       height: 210px;
       object-fit: cover;
+      display: block;
     }
 
-    .card-content {
-      padding: 20px;
+    .dienst-tekst {
+      padding: 23px;
     }
 
-    .card h3 {
+    .dienst h3 {
+      color: #263f2d;
       margin-top: 0;
-      color: #294936;
+      font-size: 22px;
+    }
+
+    .dienst p {
+      margin-bottom: 0;
+    }
+
+    .over-ons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+      margin-bottom: 70px;
+    }
+
+    .over-ons img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    .over-ons h2 {
+      color: #263f2d;
+      font-size: 32px;
+      margin-top: 0;
+    }
+
+    .over-ons ul {
+      padding-left: 20px;
+    }
+
+    .over-ons li {
+      margin-bottom: 10px;
     }
 
     .contactblok {
-      margin-top: 50px;
-      padding: 35px 20px;
-      text-align: center;
+      background: #263f2d;
       color: white;
-      background: #294936;
+      text-align: center;
+      padding: 50px 25px;
       border-radius: 8px;
     }
 
-    footer {
-      margin-top: 45px;
-      padding: 22px;
-      text-align: center;
-      color: white;
-      background: #1e3326;
+    .contactblok h2 {
+      font-size: 32px;
+      margin-top: 0;
     }
 
-    @media (max-width: 750px) {
-      .hero h2 {
-        font-size: 32px;
+    footer {
+      background: #19291e;
+      color: white;
+      text-align: center;
+      padding: 28px 20px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 800px) {
+      .header-inner {
+        display: block;
+        text-align: center;
       }
 
-      .cards {
-        grid-template-columns: 1fr;
+      nav {
+        margin-top: 12px;
       }
 
       nav a {
         display: inline-block;
-        margin: 5px;
+        margin: 5px 8px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .diensten,
+      .over-ons {
+        grid-template-columns: 1fr;
+      }
+
+      .over-ons img {
+        height: 280px;
       }
     }
   </style>
@@ -175,70 +291,164 @@
 <body>
 
   <header>
-    <h1>Rietdekkersbedrijf De Haan</h1>
+    <div class="header-inner">
+      <div class="logo">Rietdekkersbedrijf De Haan</div>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#diensten">Diensten</a>
+        <a href="#over-ons">Over ons</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <section class="hero">
     <div class="hero-content">
-      <h2>Vakmanschap onder één dak</h2>
-      <p>Rietdekken, onderhoud en reparatie in Twijzel en omgeving.</p>
-      <a class="button" href="contact.html">Vraag een vrijblijvende offerte aan</a>
+      <h1>Ambachtelijk rietdekken met oog voor kwaliteit</h1>
+
+      <p>
+        Rietdekkersbedrijf De Haan uit Twijzel verzorgt traditionele rieten daken,
+        schroefdaken, onderhoud en diverse werkzaamheden rondom uw dak.
+      </p>
+
+      <a class="button" href="contact.html">Neem contact op</a>
+      <a class="button button-light" href="#diensten">Bekijk onze diensten</a>
     </div>
   </section>
 
   <main>
+
     <section class="intro">
       <h2>Welkom bij Rietdekkersbedrijf De Haan</h2>
+
       <p>
-        Wij verzorgen vakkundig rieten daken voor woningen, boerderijen en andere gebouwen.
-        Persoonlijk contact, degelijk werk en een mooi eindresultaat staan bij ons centraal.
+        Vanuit een traditioneel rietteeltbedrijf zijn wij uitgegroeid tot een
+        allround en erkend rietdekkersbedrijf. Wij zijn aangesloten bij de
+        Vakfederatie Rietdekkers en combineren jarenlange ervaring met
+        modern vakmanschap.
       </p>
-    </section>
 
-    <section class="diensten">
-      <h2>Onze diensten</h2>
+      <p>
+        Wij zijn gespecialiseerd in het aanbrengen van ambachtelijke rieten daken
+        die voldoen aan hoge eisen op het gebied van vakmanschap, uitstraling en
+        bouwkundige kwaliteit.
+      </p>
 
-      <div class="cards">
-        <article class="card">
-          <img src="images/nieuw-rietdak.jpg" alt="Woning met een nieuw rieten dak">
-          <div class="card-content">
-            <h3>Nieuw rietdek</h3>
-            <p>Een nieuw rieten dak met aandacht voor uitstraling, kwaliteit en duurzaamheid.</p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img src="images/onderhoud-rietdak.jpg" alt="Onderhoud aan een rieten dak">
-          <div class="card-content">
-            <h3>Onderhoud</h3>
-            <p>Goed onderhoud helpt om uw rieten dak langer mooi en betrouwbaar te houden.</p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img src="images/reparatie-rietdak.jpg" alt="Reparatie aan een rieten dak">
-          <div class="card-content">
-            <h3>Reparatie</h3>
-            <p>Voor beschadigingen, lekkages en andere problemen aan uw rieten dak.</p>
-          </div>
-        </article>
+      <div class="highlight">
+        <p>
+          Of het nu gaat om een traditioneel rieten dak of een schroefdak:
+          wij denken met u mee en zorgen voor een vakkundige uitvoering van
+          begin tot eind.
+        </p>
       </div>
     </section>
 
+    <section id="diensten">
+      <h2 class="section-title">Onze diensten</h2>
+
+      <div class="diensten">
+
+        <article class="dienst">
+          <img src="images/nieuw-rietdak.jpg" alt="Ambachtelijk rieten dak op een woning">
+
+          <div class="dienst-tekst">
+            <h3>Rieten daken</h3>
+
+            <p>
+              Wij brengen zowel traditionele rieten daken als schroefdaken aan.
+              Daarbij letten wij op een mooie afwerking, een goede constructie
+              en een lange levensduur.
+            </p>
+          </div>
+        </article>
+
+        <article class="dienst">
+          <img src="images/onderhoud-rietdak.jpg" alt="Onderhoud aan een rieten dak">
+
+          <div class="dienst-tekst">
+            <h3>Onderhoud en reparatie</h3>
+
+            <p>
+              Met regelmatig onderhoud kan uw rieten dak soms weer jaren mee.
+              Ook voor reparaties, beschadigingen en onderhoud aan pannendaken
+              kunt u bij ons terecht.
+            </p>
+          </div>
+        </article>
+
+        <article class="dienst">
+          <img src="images/reparatie-rietdak.jpg" alt="Werkzaamheden aan een dak">
+
+          <div class="dienst-tekst">
+            <h3>Werk rondom het dak</h3>
+
+            <p>
+              U kunt ons ook inschakelen voor timmerwerk, dakkapellen,
+              pannenleggen, dakplaten zoals golfplaten en het aanbrengen
+              van dakgoten.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="over-ons" class="over-ons">
+      <div>
+        <h2>Vakkundig werk met persoonlijke aandacht</h2>
+
+        <p>
+          Een dak is een belangrijk onderdeel van uw woning of bedrijfspand.
+          Daarom vinden wij het belangrijk om zorgvuldig te werken en duidelijke
+          afspraken te maken.
+        </p>
+
+        <p>
+          Wij bekijken de situatie ter plaatse, geven eerlijk advies en zoeken
+          samen met u naar een passende oplossing. Daarbij staan kwaliteit,
+          veiligheid en een nette afwerking centraal.
+        </p>
+
+        <ul>
+          <li>Ervaring met traditionele rieten daken</li>
+          <li>Specialist in rietdekken en schroefdaken</li>
+          <li>Onderhoud aan rieten daken en pannendaken</li>
+          <li>Ook voor timmerwerk en werkzaamheden rondom het dak</li>
+          <li>Werkzaam in Twijzel en omgeving</li>
+        </ul>
+      </div>
+
+      <img src="images/rietdak.jpg" alt="Rieten dak in een landelijke omgeving">
+    </section>
+
+    <section class="intro">
+      <h2>Milieuvriendelijk bestrijden van algen en mos</h2>
+
+      <p>
+        Ook voor het milieuvriendelijk spuiten tegen algen en mos op uw rieten
+        en/of pannendak bent u bij ons aan het goede adres. Met de juiste
+        apparatuur kunnen wij uw dak zorgvuldig behandelen.
+      </p>
+    </section>
+
     <section class="contactblok">
-      <h2>Heeft u een vraag?</h2>
-      <p>Neem contact op voor advies of een vrijblijvende offerte.</p>
+      <h2>Heeft u plannen voor uw dak?</h2>
+
+      <p>
+        Neem gerust contact met ons op voor meer informatie, advies of een
+        vrijblijvende offerte.
+      </p>
+
       <a class="button" href="contact.html">Naar de contactpagina</a>
     </section>
+
   </main>
 
   <footer>
-    <p>&copy; 2026 Rietdekkersbedrijf De Haan Twijzel</p>
+    <p><strong>Rietdekkersbedrijf De Haan</strong></p>
+    <p>Twijzel en omgeving</p>
+    <p>&copy; 2026 Rietdekkersbedrijf De Haan</p>
   </footer>
 
 </body>
